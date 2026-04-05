@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Elite Cut Barber</title>
+  <style>
+    html{
+        scroll-behavior: smooth;
+    }
+  </style>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Montserrat:wght@400;700;900&display=swap" rel="stylesheet">
+
+  <!-- Tailwind -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Icons (Lucide) -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            emeraldPremium: '#059669',
+            navyPremium: '#0f172a',
+            maroonPremium: '#7f1d1d'
+          }
+        }
+      }
+    }
+  </script>
+</head>
+
+<body class="font-[Poppins] bg-white text-gray-800">
+
+<!-- NAVBAR -->
+<header class="fixed w-full bg-white/90 backdrop-blur border-b z-50">
+  <div class="max-w-7xl mx-auto flex items-center justify-between py-4 px-6">
+    
+    <!-- Left -->
+    <nav class="hidden md:flex gap-8 text-sm font-medium">
+      <a href="#about" class="hover:text-emeraldPremium">Story</a>
+      <a href="#services" class="hover:text-emeraldPremium">Craft</a>
+      <a href="#why" class="hover:text-emeraldPremium">Trust</a>
+    </nav>
+
+    <!-- Logo -->
+    <h1 class="font-[Montserrat] text-2xl font-black text-navyPremium">ELITE CUT</h1>
+
+    <!-- Right -->
+    <div class="hidden md:block">
+      <a href="#book" class="bg-gradient-to-r from-emeraldPremium to-maroonPremium text-white px-5 py-2 rounded-full text-sm shadow">Book Now</a>
+    </div>
+
+    <button id="menuBtn" class="md:hidden text-2xl">☰</button>
+  </div>
+
+  <div id="mobileMenu" class="hidden flex-col text-center pb-4">
+    <a href="#about" class="py-2">Story</a>
+    <a href="#services" class="py-2">Craft</a>
+    <a href="#why" class="py-2">Trust</a>
+    <a href="#book" class="py-2 text-emeraldPremium">Book Now</a>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="h-screen flex items-center justify-center text-center bg-cover bg-center" style="background-image:url(./Images/Gemini_Generated_Image_ywrm2xywrm2xywrm.png);">
+  <div class="bg-white/80 backdrop-blur p-10 rounded-2xl max-w-xl shadow-lg">
+    <h2 class="text-5xl font-[Montserrat] font-black text-navyPremium">Your Style. Upgraded.</h2>
+    <p class="mt-4 text-gray-600">Premium cuts, sharp fades, and confidence that hits different.</p>
+
+    <div class="flex justify-center gap-4 mt-6">
+      <a href="#book" class="bg-maroonPremium text-white px-6 py-3 rounded-full">Book Now</a>
+      <a href="#services" class="border border-navyPremium px-6 py-3 rounded-full">Explore</a>
+    </div>
+
+    <div class="flex justify-center gap-6 mt-8 text-sm text-gray-600">
+      <div class="flex items-center gap-2"><i data-lucide="scissors"></i> Expert Barbers</div>
+      <div class="flex items-center gap-2"><i data-lucide="star"></i> Premium Service</div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="py-24 px-6 max-w-6xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+  <img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1" class="rounded-2xl shadow" />
+  <div>
+    <h3 class="text-4xl font-[Montserrat] font-bold text-navyPremium mb-4">What is Elite Cut?</h3>
+    <p class="text-gray-600 leading-relaxed">Elite Cut is where modern grooming meets luxury. We don’t just cut hair — we craft identity. Every detail, from fade to finish, is designed to elevate your presence.</p>
+
+    <div class="grid grid-cols-2 gap-6 mt-8">
+      <div class="p-4 bg-emerald-50 rounded-xl">
+        <h4 class="font-bold text-emeraldPremium">500+</h4>
+        <p class="text-sm">Happy Clients</p>
+      </div>
+      <div class="p-4 bg-maroon-50 rounded-xl">
+        <h4 class="font-bold text-maroonPremium">5 Years</h4>
+        <p class="text-sm">Experience</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services" class="py-24 bg-gray-50 px-6" style="background-color: #1F0000;">
+  <div class="max-w-6xl mx-auto text-center">
+    <h3 class="text-4xl font-[Montserrat] font-bold text-navyPremium mb-12" style="color: #fff;">Our Signature Craft</h3>
+
+    <div class="grid md:grid-cols-3 gap-8">
+      <div class="p-8 rounded-2xl shadow hover:shadow-lg transition" style="border: #fff 2px solid;">
+        <i data-lucide="scissors" class="mx-auto mb-4 text-emeraldPremium"></i>
+        <h4 class="font-semibold text-lg" style="color: #fff;">Haircut</h4>
+        <p class="text-gray-500 text-sm mt-2" style="color: #b8b8b8;">Precision cuts tailored to your face & vibe.</p>
+      </div>
+
+      <div class="p-8 rounded-2xl shadow hover:shadow-lg transition" style="border: #fff 2px solid;">
+        <i data-lucide="user" class="mx-auto mb-4 text-maroonPremium"></i>
+        <h4 class="font-semibold text-lg" style="color: #fff;">Beard Styling</h4>
+        <p class="text-gray-500 text-sm mt-2" style="color: #b8b8b8;">Clean trims & sharp edges for elite looks.</p>
+      </div>
+
+      <div class="p-8 rounded-2xl shadow hover:shadow-lg transition" style="border: #fff 2px solid;">
+        <i data-lucide="sparkles" class="mx-auto mb-4 text-emeraldPremium"></i>
+        <h4 class="font-semibold text-lg" style="color: #fff;">Full Grooming</h4>
+        <p class="text-gray-500 text-sm mt-2" style="color: #b8b8b8;">Hair, beard & care — complete transformation.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY -->
+<section id="why" class="py-24 px-6 max-w-6xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+  <div>
+    <h3 class="text-4xl font-[Montserrat] font-bold text-navyPremium mb-6">Why Elite Hits Different</h3>
+
+    <div class="space-y-4">
+      <div class="flex gap-3 items-start">
+        <i data-lucide="check-circle" class="text-emeraldPremium"></i>
+        <p>Highly skilled barbers with modern techniques</p>
+      </div>
+      <div class="flex gap-3 items-start">
+        <i data-lucide="shield-check" class="text-maroonPremium"></i>
+        <p>Hygienic tools & premium environment</p>
+      </div>
+      <div class="flex gap-3 items-start">
+        <i data-lucide="coffee" class="text-emeraldPremium"></i>
+        <p>Relaxing experience, not just a haircut</p>
+      </div>
+    </div>
+  </div>
+
+  <img src="https://images.unsplash.com/photo-1585747860715-2ba37e788b70" class="rounded-2xl shadow" />
+</section>
+
+<!-- BOOK -->
+<section id="book" class="py-24 bg-gradient-to-r from-emerald-50 to-maroon-50 px-6 text-center">
+  <h3 class="text-4xl font-[Montserrat] font-bold text-navyPremium mb-6">Lock Your Look In</h3>
+
+  <form id="bookingForm" class="max-w-md mx-auto space-y-4 bg-white p-8 rounded-2xl shadow">
+    <input type="text" placeholder="Your Name" required class="w-full p-3 border rounded-lg" />
+    <input type="email" placeholder="Email" required class="w-full p-3 border rounded-lg" />
+    <input type="datetime-local" required class="w-full p-3 border rounded-lg" />
+    <button class="w-full bg-gradient-to-r from-emeraldPremium to-maroonPremium text-white py-3 rounded-lg">Book Appointment</button>
+  </form>
+</section>
+
+<script>
+  lucide.createIcons();
+
+  const menuBtn = document.getElementById('menuBtn');
+  const mobileMenu = document.getElementById('mobileMenu');
+
+  menuBtn.addEventListener('click', () => {
+    mobileMenu.classList.toggle('hidden');
+  });
+
+  document.getElementById('bookingForm').addEventListener('submit', function(e){
+    e.preventDefault();
+
+    const phone = "923101021199";
+    const message = "New Appointment Request from Website";
+
+    window.open(`https://wa.me/${phone}?text=${encodeURIComponent(message)}`);
+  });
+</script>
+
+</body>
+</html>
