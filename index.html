@@ -160,9 +160,12 @@
   <h3 class="text-4xl font-[Montserrat] font-bold text-navyPremium mb-6">Lock Your Look In</h3>
 
   <form id="bookingForm" class="max-w-md mx-auto space-y-4 bg-white p-8 rounded-2xl shadow">
-    <input type="text" placeholder="Your Name" required class="w-full p-3 border rounded-lg" />
-    <input type="email" placeholder="Email" required class="w-full p-3 border rounded-lg" />
-    <input type="datetime-local" required class="w-full p-3 border rounded-lg" />
+    <input id="name" type="text" placeholder="Your Name" required class="w-full p-3 border rounded-lg" />
+    <input id="email" type="email" placeholder="Email" required class="w-full p-3 border rounded-lg" />
+    <input id="date" type="date" required class="w-full p-3 border rounded-lg" />
+    <select id="time" required class="w-full p-3 border rounded-lg">
+      <option value="">Select Time Slot</option>
+    </select>
     <button class="w-full bg-gradient-to-r from-emeraldPremium to-maroonPremium text-white py-3 rounded-lg">Book Appointment</button>
   </form>
 </section>
@@ -177,15 +180,36 @@
     mobileMenu.classList.toggle('hidden');
   });
 
+    const timeSelect = document.getElementById('time');
+  const startHour = 10; // 10 AM
+  const endHour = 22; // 10 PM
+
+  for (let hour = startHour; hour < endHour; hour++) {
+    let time = `${hour}:00`;
+    let display = hour > 12 ? `${hour-12}:00 PM` : `${hour}:00 AM`;
+    if(hour === 12) display = "12:00 PM";
+
+    const option = document.createElement('option');
+    option.value = display;
+    option.textContent = display;
+    timeSelect.appendChild(option);
+  }
+
   document.getElementById('bookingForm').addEventListener('submit', function(e){
     e.preventDefault();
 
-    const phone = "923101021199";
-    const message = "New Appointment Request from Website";
+    const name = document.getElementById('name').value;
+    const email = document.getElementById('email').value;
+    const date = document.getElementById('date').value;
+    const time = document.getElementById('time').value;
 
-    window.open(`https://wa.me/${phone}?text=${encodeURIComponent(message)}`);
+    const phone = "923182553004"; // replace
+
+    const message = `Appointment Request:%0AName: ${name}%0AEmail: ${email}%0ADate: ${date}%0ATime: ${time}`;
+
+    window.open(`https://wa.me/${phone}?text=${message}`);
+
   });
 </script>
-
 </body>
 </html>
